@@ -1,3 +1,5 @@
-export default {
-  content: ["./index.html", "./src/**/*.{js,jsx}"],
+module.exports = {
+  content: ["./src/**/*.{js,jsx}", "./public/index.html"],
   theme: { extend: {} },
+  plugins: [],
+};
